@@ -4,25 +4,25 @@ Data engineer in Nairobi. I build data platforms for civil-liberties research, a
 
 ## What I'm working on
 
-**[CLIO](https://github.com/Sanjomwa/Civil-Liberties-Intelligence-Observatory)** (Civil Liberties Intelligence Observatory) is a method for turning heterogeneous information-control signals into validated, uncertainty-stated evidence. It is piloted in Kenya and built to extend to other countries. It joins network-interference measurements, conflict events and platform transparency data into governed data marts, and classifies every week into a pressure regime.
+**[CLIO](https://github.com/Sanjomwa/Civil-Liberties-Intelligence-Observatory)** (Civil Liberties Intelligence Observatory) is a verification method for information-controls findings: internet censorship, shutdowns, throttling and content takedowns. It audits each published finding against the record of the source that produced its data, and gives every finding a graded evidence level, with "insufficient coverage" and "unknown" as allowed answers. A pilot observatory for Kenya and Uganda is its test bench.
 
-Start here: the [CLIO live dashboard](https://civil-lliberties-intelligence-observatory-toafjdj5xoc.streamlit.app/) and the [CLIO Findings Explorer](https://cfe-frontend-prod-qf6bvfuxjq-ew.a.run.app).
+Start here: the [CLIO live dashboard](https://civil-lliberties-intelligence-observatory-toafjdj5xoc.streamlit.app/).
 
 ```mermaid
 flowchart LR
     OONI["OONI network measurements"] --> P["Bruin pipelines on BigQuery"]
-    ACLED["ACLED conflict events"] --> P
-    GTR["Google Transparency Report"] --> P
-    P --> M["Weekly classified data marts"]
-    M -- "committed snapshot" --> CFE["CLIO Findings Explorer"]
+    CR["Cloudflare Radar outage signals"] --> P
+    IODA["IODA outage signals (pending terms)"] -.-> P
+    P --> R["Evidence-graded records of information controls"]
+    R --> V["Verification: findings audited against the source's own record"]
 ```
 
 ## Selected work
 
 | Project | What it shows |
 |---|---|
-| [CLIO Findings Explorer](https://github.com/Sanjomwa/clio-findings-explorer) · [live](https://cfe-frontend-prod-qf6bvfuxjq-ew.a.run.app) | Five Kenya findings, each one classified week with its evidence and a limitations box. 671 tests, including one that recomputes all 2,029 numbers on the evidence cards from the raw snapshot. Cloud Run and Neon, auto-deploy to dev, manual promotion to production, OpenTelemetry and an on-call agent with usage caps and a kill switch. |
-| [CLIO](https://github.com/Sanjomwa/Civil-Liberties-Intelligence-Observatory) | The platform itself: ingestion, SQL data marts and the weekly regime classification. |
+| [CLIO](https://github.com/Sanjomwa/Civil-Liberties-Intelligence-Observatory) | The platform itself: ingestion, SQL data marts, and the audit checks that verify each finding against its source. |
+| [CLIO Findings Explorer](https://github.com/Sanjomwa/clio-findings-explorer) | A public app for curated CLIO findings, with tests that recompute every published number from a versioned snapshot. Offline while it's rebuilt on network-measurement data only. |
 | [Civil Liberties Knowledge Assistant](https://github.com/Sanjomwa/Civil-Liberties-Knowledge-Assistant) | A RAG assistant on internet censorship and digital rights in East Africa (2022 to 2026), grounded in OONI, Access Now, CIPESA and Freedom House sources. Every answer cites its source. |
 | [agent-relay](https://github.com/Sanjomwa/agent-relay) | An HTTP task relay extended with OpenTelemetry, a per-route 5xx alert and a read-only incident responder gated by code policy and human approval. |
 
