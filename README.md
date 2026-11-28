@@ -4,7 +4,7 @@ Data engineer in Nairobi. I build data platforms for civil-liberties research, a
 
 ## What I'm working on
 
-**[CLIO](https://github.com/Sanjomwa/Civil-Liberties-Intelligence-Observatory)** (Civil Liberties Intelligence Observatory) is a verification method for information-controls findings: internet censorship, shutdowns, throttling and content takedowns. It audits each published finding against the record of the source that produced its data, and gives every finding a graded evidence level, with "insufficient coverage" and "unknown" as allowed answers. A pilot observatory for Kenya and Uganda is its test bench.
+**[CLIO](https://github.com/Sanjomwa/Civil-Liberties-Intelligence-Observatory)** (Civil Liberties Intelligence Observatory) is a verification method for information-controls findings: internet censorship, shutdowns, throttling and content takedowns. It audits each published finding against the record of the source that produced its data. Findings are confidence-qualified, with "insufficient evidence" as an allowed answer, and CLIO is moving to separate evidence grades for observation, mechanism and actor. A pilot observatory (Kenya now, Uganda planned) is its test bench.
 
 Start here: the [CLIO live dashboard](https://civil-lliberties-intelligence-observatory-toafjdj5xoc.streamlit.app/).
 
