@@ -11,8 +11,8 @@ Start here: the [CLIO live dashboard](https://civil-lliberties-intelligence-obse
 ```mermaid
 flowchart LR
     OONI["OONI network measurements"] --> P["Bruin pipelines on BigQuery"]
-    CR["Cloudflare Radar outage signals"] --> P
-    IODA["IODA outage signals (pending terms)"] -.-> P
+    CR["Cloudflare Radar outage signals (planned)"] -.-> P
+    IODA["IODA outage signals (planned)"] -.-> P
     P --> R["Evidence-graded records of information controls"]
     R --> V["Verification: findings audited against the source's own record"]
 ```
